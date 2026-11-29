@@ -8,7 +8,7 @@ from card import *
 b = []
 W, BH = 72, 28
 XS = [96, 182, 268]
-LAY = [dict(stack=66, library=120, heap=186, code=214), dict(stack=92, library=160, heap=200, code=228), dict(stack=58, library=96, heap=160, code=188)]
+LAY = [dict(stack=66, library=120, heap=182, code=214), dict(stack=88, library=152, heap=186, code=218), dict(stack=58, library=96, heap=156, code=188)]
 NAME = dict(stack='stack', library='libraries', heap='heap', code='code')
 AIM = 134
 b.append(cap(84, 42, 'launch', MUTE, 'end'))
