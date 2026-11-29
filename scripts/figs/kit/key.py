@@ -26,6 +26,7 @@ KINDS = {
     'library':  ('code', 'ki-library', 'libraries', 'ready-made code it loads'),
     'attack':   ('harm', 'ki-attack', 'attack', 'what the attacker put there'),
     'fail':     ('harm', 'ki-attack', 'fails', 'it breaks or is refused'),
+    'lost':     ('harm', 'ki-attack', 'lost', 'a value wiped out'),
     'defence':  ('safe', 'ki-defence', 'defence', 'a check that holds'),
     'ok':       ('safe', 'ki-ok', 'holds', 'it passes, it is safe'),
     'now':      ('now', 'ki-now', 'now', 'the step happening'),

@@ -1,6 +1,6 @@
 # under-the-code — STATE
 
-**ONE COLOUR CODE FOR THE BOOK, STARTED 2026-11-29 (`docs/figure-method.md`, "The colour code"; `UNDER.md` §4ai, last subsection).** Blue data, violet code, red attack or failure, green safe, gold now; icons; a fold-out key on each figure. On branch `claude/vigilant-knuth-mntpdf` for Figs 3.5 and 3.7 to 3.11, not deployed. Waiting on the owner's look before the rest of Part I and the other parts.
+**ONE COLOUR CODE FOR THE BOOK, STARTED 2026-11-29 (`docs/figure-method.md`, "The colour code"; `UNDER.md` §4ai, last subsection).** Blue data, violet code, red attack or failure, green safe, gold now; icons; a fold-out key on each figure. On branch `claude/vigilant-knuth-mntpdf` for all of Chapter 3 (Figs 3.1 to 3.11), not deployed. Waiting on the owner's look before the rest of Part I and the other parts.
 
 **PART I FIGURES REWORKED WITH THE OWNER, 2026-11-12 → 2026-11-20 (`UNDER.md` §4ai; `docs/figure-method.md`).** His two rules: understandable, and simple. Deployed 2026-11-20 (main 0baa5a2). Figs 3.7 to 3.11 were then redrawn on his word, redone after "not understandable ... look toys", and deployed 2026-11-24. Next: his look; then the same method on Part II.
 
