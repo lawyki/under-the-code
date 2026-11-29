@@ -12,6 +12,26 @@ The owner's law: the card already has its "How it works" strip, so the picture a
 6. **Motion is the explanation.** What changes moves; the steps under the figure let the reader stop on each moment, so no text has to narrate the sequence.
 7. **Nothing is said twice.** Not by the picture and the caption, not by the caption and the strip, not by the figure and the prose beside it.
 
+## The colour code (owner, 2026-11-29; `scripts/figs/kit/key.py`)
+
+"Use just the same color for register everywhere, and then just explain that once ... a compressible thing where people can double check ... we keep that colors throughout the book. Even though the designs might change." And: "rather use icons than text"; "taking the space is a big part of it".
+
+Five colours, one meaning each, in every part. A colour never means a second thing; everything else is neutral ink.
+
+| colour | means | covers |
+|---|---|---|
+| blue | data | a value and where it is kept: a register, the stack, the heap, memory |
+| violet | code | instructions: the program's code, libraries, a fragment |
+| red | attack or failure | what an attacker put there; something breaking or refused |
+| green | safe | a check that held, a defence |
+| gold | now | the step happening |
+
+- **Icons tell the kinds apart within a colour** (stack and heap are both blue; code and libraries both violet). The set is in `key.py`; a page carries it once as a hidden sprite.
+- **A kind is named in words once per figure**, where it first appears; after that the icon and the colour carry it.
+- **Each figure that uses the code has a fold-out key** under its caption (`key_html`): its dots show the figure's colours while shut; open, it lists each icon with its name and a few words. It lists only what that figure uses.
+- **Two sizes of type, and room.** Names are quiet small capitals at 13 units; what a thing holds is larger (15) and in its colour. Do not pack rows to save height: if text cannot be cut, the figure grows.
+- Where this replaces the older Part I rule (gold = acts, blue = data or charge, red = blocks, green = holds): gold now means only "now"; a kernel, a result or a region is no longer gold or red by habit. Figures move to the code chapter by chapter.
+
 ## What works (record as it is learned)
 
 - *Steps instead of narration (2026-11-04).* Named step buttons ("0 V | 0.7 V", "press 1 | 2 | 3") replace the "first this, then that" sentences: the reader holds each moment.

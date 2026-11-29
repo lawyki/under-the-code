@@ -2053,6 +2053,33 @@
     .fig-hint-cursor { animation: none; }
     .is-armed .fig-live-hint { animation: none; }
   }
+  /* === The colour code and its key (owner, 2026-11-29; scripts/figs/kit/key.py) ===
+     Five colours, one meaning each, in every part: data, code, harm, safe, now. Icons tell the kinds apart within a
+     colour. Each figure that uses the code carries a fold-out key: the dots show its colours while it is shut. */
+  :root { --k-data: #86a8ff; --k-code: #c8a6ff; --k-harm: #ec8d8d; --k-safe: #9bd89b; --k-now: #d4a853; }
+  .k-sprite { position: absolute; }
+  .k-data { color: var(--k-data); } .k-code { color: var(--k-code); } .k-harm { color: var(--k-harm); } .k-safe { color: var(--k-safe); } .k-now { color: var(--k-now); }
+  .fig-key { position: relative; z-index: 1; margin-top: 16px; border-top: 1px solid rgba(255,255,255,0.1); }
+  .fig-key + .fig-how { margin-top: 0; border-top: 0; }
+  .fig-key > summary { display: flex; align-items: center; gap: 10px; cursor: pointer; list-style: none; padding: 12px 0 10px;
+    font: 11px/1 'DM Mono', ui-monospace, monospace; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent, #d4a853); }
+  .fig-key > summary::-webkit-details-marker { display: none; }
+  .fig-key > summary::after { content: ""; width: 6px; height: 6px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(-45deg); transition: transform 0.15s ease; }
+  .fig-key[open] > summary::after { transform: rotate(45deg); }
+  .fig-key > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+  .fig-key-dots { display: inline-flex; gap: 5px; }
+  .fig-key-dots i { width: 9px; height: 9px; border-radius: 50%; background: currentColor; }
+  .fig-key ul { list-style: none; margin: 2px 0 12px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px 22px; max-width: none;
+    font-family: var(--sans); font-size: 14px; line-height: 1.35; }
+  .fig-key li { display: flex; align-items: center; justify-content: flex-start; gap: 10px; margin: 0; text-align: left; }
+  .diagram-card .fig-key li svg, .light-diagram .fig-key li svg, .diagram-card.fig-v2 .fig-key li svg { width: 17px; height: 17px; max-width: none; margin: 0; flex: none; display: block; position: static; }   /* not a figure: the card's svg rules must not reach it */
+  .fig-key li b { font-weight: 500; }
+  .fig-key li { color: rgba(255,255,255,0.72); } .fig-key li b, .fig-key li svg { color: inherit; }
+  .fig-key li.k-data b, .fig-key li.k-data svg { color: var(--k-data); } .fig-key li.k-code b, .fig-key li.k-code svg { color: var(--k-code); }
+  .fig-key li.k-harm b, .fig-key li.k-harm svg { color: var(--k-harm); } .fig-key li.k-safe b, .fig-key li.k-safe svg { color: var(--k-safe); }
+  .fig-key li.k-now b, .fig-key li.k-now svg { color: var(--k-now); }
+  .is-fullscreen .fig-key { display: none; }
+  @media (prefers-reduced-motion: reduce) { .fig-key > summary::after { transition: none; } }
   /* a small running picture set in the text itself, on the paper: no card, no caption, no controls */
   .text-loop { max-width: 300px; margin: 4px auto 30px; }
   .text-loop svg { display: block; width: 100%; height: auto; }

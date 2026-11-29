@@ -3939,6 +3939,14 @@ A first redraw (2026-11-20) cut them to bare blocks and acronyms. Owner, 2026-11
 Captions are one line; what the long captions held is in the prose or the strips. The glossary keeps `gadget` and `PAC` at Chapter 3 by name. The first redraw was reviewed by blind readers, a second reader and two fact checks, and their fact findings carry over (the 28-bit number, forty against thirty-two bytes, "one of the worm's ways in"); the redo was checked by eye at 375 and 1440 px and by Gate 1 (still and motion, fullscreen, Chromium: zero, with the five off the exceptions list), clip 0, dashes clean, anchors unchanged.
 Open, not touched: Fig 15.2 (Part IV, kept original) still says "2003+ · randomisation" and "2017+ · hardware-signed RA" against this chapter's 2001 and 2018; the Morris "23" stays (owner ruling).
 
+### The colour code, icons and the key (2026-11-29)
+Owner, on the redone Figs 3.7 to 3.11: "they are better ... a big part of the problem is the fact that the text feels so monotonic, and in many places there's just text crammed together ... rather use icons than text ... the same color for register everywhere ... explain that once ... a compressible thing where people can double check ... we keep that colors throughout the book."
+
+A map of what colours mean today in all five parts (one reader per part, then three independent proposals) found red (goes wrong) and green (safe) already near-consistent book-wide and everything else chosen figure by figure ("register" in five colours in Part I alone). The code that came out of it, five colours with one meaning each, is in `docs/figure-method.md` and `scripts/figs/kit/key.py`: blue data, violet code, red attack or failure, green safe, gold now; icons tell kinds apart within a colour; a kind is named once per figure; each figure carries a fold-out key (`.fig-key` in `book.css`, the icon sprite once per page).
+
+Applied so far, on the branch: Figs 3.5 and 3.7 to 3.11. Fig 3.5 recoloured only (the kernel region was red, the stack gold; now neutral and blue), so 3.5 and 3.9 show the same regions in the same colours. 3.7 and 3.8: each row an icon, a quiet name and its contents; the buffer drawn as its sixteen bytes; red takes each row in turn. 3.9: regions as icons, named once beside the first launch. 3.10: return addresses red, existing code violet, the pair in use gold. 3.11: icons on the two headings. Gate 1 (still and motion, fullscreen, Chromium) zero on the six; clip 0.
+To do: the rest of Part I to the code (registers and instructions in Chs 1 and 3, the gold kernel in the Bridge), then Parts II to V, whose palettes differ: the hues there need light- and dark-card values with the same meanings.
+
 ## 5. Known non-defects / deliberate choices (do not "fix" blindly)
 
 - **The three laws (owner, 2026-10-10) override older entries here.** No em
